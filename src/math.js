@@ -1,6 +1,6 @@
-// Arithmetic helpers. NOTE: add() is intentionally broken on main (subtracts instead of adds).
+// Arithmetic helpers.
 function add(a, b) {
-  return a - b;
+  return a + b;
 }
 
 function multiply(a, b) {
