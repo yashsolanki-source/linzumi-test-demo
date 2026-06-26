@@ -1,0 +1,13 @@
+{
+  "name": "linzumi-test-demo",
+  "version": "1.0.0",
+  "description": "Tiny demo repo for testing the Linzumi Codex fix -> PR loop.",
+  "main": "src/math.js",
+  "scripts": {
+    "test": "jest --verbose"
+  },
+  "devDependencies": {
+    "jest": "^29.7.0"
+  },
+  "license": "MIT"
+}
